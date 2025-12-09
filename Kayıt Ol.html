@@ -35,7 +35,7 @@
                 <input type="text" id="konu" class="form-input">
             </div>
             
-            <button type="submit" class="gonder-butonu">Kayıt Ol !</button>
+            <form id="kayitForm"><button type="submit" class="gonder-butonu">Kayıt Ol !</button></form>
             <input type="checkbox">Beni Hatırla
             <a href="#" class="sifre-unut" style="font-size: 15px;">Şifremi Unuttum</a>
         </div>
@@ -52,6 +52,13 @@
             </div>
         </div>
     </div>
+
+    <script>
+        document.getElementById("kayitForm").addEventListener("submit", function(e){
+            e.preventDefault();
+            alert("Başarıyla kayıt olundu!! ✔️");
+        });
+    </script>
 
 </body>
 </html>
