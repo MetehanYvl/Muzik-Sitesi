@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Müzik Sitesi | Kayıt Ol !</title>
+    <link rel="stylesheet" href="cssdosya.css">
+</head>
+<body>
+    <div class="ust-nav">
+        <h1>Müzik Sitesi</h1>
+    </div>
+    <div class="ust-nav">
+        <a href="Ana Sayfa.html">Ana Sayfa</a>
+        <a href="Hakkımızda.html">Hakkımızda</a>
+        <a href="İletişim.html">İletişim</a>
+        <a href="Albümler.html">Albümler</a>
+        <a href="Galeri.html">Galeri</a>
+        <a href="Kayıt Ol.html" class="kayit-btn">Kayıt Ol!</a>
+    </div>
+
+    <div class="grid-container">
+        <div class="muzik-kart">
+            <a>
+                <img src="Die lit album cover.jpeg" alt="">
+            </a>
+        </div>    
+        <br>
+        <h1>Playboi Carti - Die Lit</h1>
+        <p class="yazi-orta">
+            <div class="tracklist-konteyner">
+                            1 - Long Time (Intro) 
+                            <br>
+                            2 - R.I.P.
+                            <br> 
+                            3 - Lean 4 Real (feat. Skepta) 
+                            <br>
+                            4 - Old Money 
+                            <br>
+                            5 - Love Hurts (feat. Travis Scott) 
+                            <br>
+                            6 - Shoota (feat. Lil Uzi Vert) 
+                            <br>
+                            7 - Right Now (feat. Pi’erre Bourne) 
+                            <br>
+                            8 - Poke It Out (feat. Nicki Minaj) 
+                            <br>
+                            9 - Home (KOD) 
+                            <br>
+                            10 - Fell in Luv (feat. Bryson Tiller) 
+                            <br>
+                            11 - Foreign 
+                            <br>
+                            12 - Pull Up 
+                            <br>
+                            13 - Mileage (feat. Chief Keef) 
+                            <br>
+                            14 - FlatBed Freestyle 
+                            <br>
+                            15 - No Time (feat. Gunna) 
+                            <br>
+                            16 - Middle of the Summer (feat. Red Coldhearted) 
+                            <br>
+                            17 - Choppa Won’t Miss (feat. Young Thug) 
+                            <br>
+                            18 - R.I.P. Fredo (feat. Young Nudy) 
+                            <br>
+                            19 - Top (feat. Pi’erre Bourne) 
+            </div>
+        </p>
+    </div>
+
+    <div class="form-konteyner">
+        <h2 style="text-align: center;">Albümü Hakkındaki Fikirlerini Yaz!!</h2>
+    </div>
+
+    <table>
+        <div class="form-konteyner">
+            <div class="form-satir">
+            <label for="kullaniciAdi" class="form-etiket">Kullanıcı adınız </label>
+            <input type="text" id="kullaniciAdi" class="form-input">
+        </div>
+        <div class="form-satir" style="align-items: flex-start;">
+                <label for="ileti" class="form-etiket">Yorumunuz</label>
+                <textarea id="ileti" class="form-textarea" required></textarea>
+        </div>
+        <form id="yorumForm"><button type="submit" class="gonder-butonu">Gönder</button></form>
+        
+
+    </table>
+    <br><br><br><br><br><br><br><br>
+    <div class="site-footer">
+        <div class="footer-icerik">
+            <div class="footer-sol">
+                <span>🎵</span>
+                <p>Tel: GSM +90 5XX XXX XX XX | E-posta: metehandagkiran15@gmail.com</p>
+            </div>
+            <div class="footer-sag">
+                <p>Copyright © 2025 Müzik Sitesi | Powered by Müzik Sitesi</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    document.getElementById("yorumForm").addEventListener("submit", function(e){
+            e.preventDefault();
+            alert("Değerlendirme başarıyla gönderildi! ✔️");
+    });
+    </script>
+
+</body>
+</html>

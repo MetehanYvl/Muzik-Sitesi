@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Müzik Sitesi | Galeri</title>
+<link rel="stylesheet" href="cssdosya.css">
+
+</head>
+
+<body>
+
+    <div class="ust-nav">
+        <h1>Müzik Sitesi</h1>
+    </div>
+
+    <div class="ust-nav">
+        <a href="Ana Sayfa.html">Ana Sayfa</a>
+        <a href="Hakkımızda.html">Hakkımızda</a>
+        <a href="İletişim.html">İletişim</a>
+        <a href="Albümler.html">Albümler</a>
+        <a href="Galeri.html">Galeri</a>
+        <a href="Kayıt Ol.html" class="kayit-btn">Kayıt Ol!</a>
+    </div>
+
+    <div class="banner">
+        <h1>Resim Galerisi</h1>
+        <p>Sitemizde bulunan görselleri burada keşfedebilirsiniz.</p>
+    </div>
+
+    <div class="galeri-container">
+
+        <div class="galeri-item"><img src="Die lit album cover.jpeg"></div>
+        <div class="galeri-item"><img src="wlrV1.jpg"></div>
+        <div class="galeri-item"><img src="Motive.jpeg"></div>
+        <div class="galeri-item"><img src="A Great Chaos.jpg"></div>
+        <div class="galeri-item"><img src="blond.jpg"></div>
+        <div class="galeri-item"><img src="igor.jpg"></div>
+        <div class="galeri-item"><img src="utopia.jpg"></div>
+        <div class="galeri-item"><img src="sofaygo mania.jpg"></div>
+        <div class="galeri-item"><img src="banner4.jpg"></div>
+        <div class="galeri-item"><img src="ChatGPT Image 8 Ara 2025 16_35_14.png"></div>
+        <div class="galeri-item"><img src="ken carson margiela.png"></div>
+        <div class="galeri-item"><img src="motiuzi şarkılar sokaklara ait.png"></div>
+        <div class="galeri-item"><img src="in the air.png"></div>
+        <div class="galeri-item"><img src="kanye.jpg"></div>
+    </div>
+
+    <div class="popup-arkaplan" id="popup">
+        <span class="popup-kapat" onclick="popupKapat()">&times;</span>
+        <img id="popupImg">
+    </div>
+
+    <div class="site-footer">
+        <div class="footer-icerik">
+            <div class="footer-sol">
+                <span>🎵</span>
+                <p>Tel: GSM +90 5XX XXX XX XX | E-posta: metehandagkiran15@gmail.com</p>
+            </div>
+            <div class="footer-sag">
+                <p>Copyright © 2025 Müzik Sitesi | Powered by Müzik Sitesi</p>
+            </div>
+        </div>
+    </div>
+
+<script>
+const popup = document.getElementById("popup");
+const popupImg = document.getElementById("popupImg");
+
+document.querySelectorAll(".galeri-item img").forEach(img => {
+    img.addEventListener("click", () => {
+        popupImg.src = img.src;
+        popup.classList.add("active");
+    });
+});
+
+function popupKapat(){
+    popup.classList.remove("active");
+}
+</script>
+
+</body>
+</html>
