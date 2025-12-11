@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Müzik Sitesi | Kayıt Ol !</title>
+    <link rel="stylesheet" href="cssdosya.css">
+</head>
+<body>
+    <div class="ust-nav">
+        <h1>Müzik Sitesi</h1>
+    </div>
+    <div class="ust-nav">
+        <a href="Ana Sayfa.html">Ana Sayfa</a>
+        <a href="Hakkımızda.html">Hakkımızda</a>
+        <a href="İletişim.html">İletişim</a>
+        <div class="dropdown">
+            <a href="Albümler.html" class="dropbtn">Albümler</a>
+            <div class="dropdown-content">
+                <a href="Die Lit.html">Playboi Carti - Die Lit</a>
+                <a href="taycan.html">Motive - taycan</a>
+                <a href="Albümler.html">Daha Fazlasını Keşfedin!!</a>
+            </div>
+        </div>
+        <a href="Galeri.html">Galeri</a>
+        <a href="Kayıt Ol.html" class="kayit-btn">Kayıt Ol!</a>
+    </div>
+
+    <div class="grid-container">
+        <div class="muzik-kart">
+            <a>
+                <img src="Motive.jpeg" alt="">
+            </a>
+        </div>    
+        <br>
+        <h1>Motive - taycan</h1>
+        <p class="yazi-orta">
+            <div class="tracklist-konteyner">
+                            1 - dragon
+                            <br>
+                            2 - mantra
+                            <br>
+                            3 - tanktop (feat. Murda)
+                            <br>
+                            4 - av
+                            <br>
+                            5 - sorun ben
+                            <br>
+                            6 - otelden otele
+                            <br>
+                            7 - alaçatı’da
+                            <br>
+                            8 - like an angel (feat. RUBY)
+                            <br>
+                            9 - bir
+                            <br>
+                            10 - sirenler çalsın (feat. Bekom, Jefe & Bar B)
+                            <br>
+                            11 - spacetusu
+                            <br>
+                            12 - letty & dom freestyle
+                            <br>
+                            13 - champion
+                            <br>
+                            14 - en iyilerden bile (feat. Bar B)
+                            <br>
+                            15 - alev (feat. Bekom)
+                            <br>
+                            16 - alacakaranlık (feat. Yung Kafa & Küçük Efendi)
+                            <br>
+                            17 - rüyalar anılar kadar önemlidir
+                            <br>
+                            18 - hanımefendi rmx
+                            <br>    
+                            19 - 1’ini öldürmek niçin kötüdür?
+                            <br>
+                            20 - intro (feat. ORB1) 
+            </div>
+        </p>
+    </div>
+
+    <div class="form-konteyner">
+        <h2 style="text-align: center;">Albümü Hakkındaki Fikirlerini Yaz!!</h2>
+    </div>
+
+    <table>
+        <div class="form-konteyner">
+            <div class="form-satir">
+            <label for="kullaniciAdi" class="form-etiket">Kullanıcı adınız </label>
+            <input type="text" id="kullaniciAdi" class="form-input">
+        </div>
+        <div class="form-satir" style="align-items: flex-start;">
+                <label for="ileti" class="form-etiket">Yorumunuz</label>
+                <textarea id="ileti" class="form-textarea" required></textarea>
+        </div>
+        <form id="yorumForm"><button type="submit" class="gonder-butonu">Gönder</button></form>
+        
+
+    </table>
+    <br><br><br><br><br><br><br><br>
+    <div class="site-footer">
+        <div class="footer-icerik">
+            <div class="footer-sol">
+                <span>🎵</span>
+                <p>Tel: GSM +90 5XX XXX XX XX | E-posta: metehandagkiran15@gmail.com</p>
+            </div>
+            <div class="footer-sag">
+                <p>Copyright © 2025 Müzik Sitesi | Powered by Müzik Sitesi</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    document.getElementById("yorumForm").addEventListener("submit", function(e){
+            e.preventDefault();
+            alert("Değerlendirme başarıyla gönderildi! ✔️");
+    });
+    </script>
+
+</body>
+</html>
