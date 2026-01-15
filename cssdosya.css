@@ -137,9 +137,7 @@
         background: #333;
     }
 
-
-
-    .site-footer {
+    .site-footer{
         background-color: #333333;
         color: #bbbbbb;
         padding: 30px 5%;
@@ -159,8 +157,6 @@
         color: #c080ff;
         margin-right: 15px;
     }
-
-
 
     .kayit-btn {
         background-color: #4a148c ; 
@@ -390,4 +386,65 @@
 
     .yazi-orta {
         text-align: center;
+    }
+    .album-card {
+        display: flex;
+        gap: 40px;
+        background: #121212;
+        padding: 30px;
+        border-radius: 20px;
+        font-family: 'Inter', sans-serif;
+        color: white;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .cover-art img {
+        width: 280px;
+        height: 280px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    }
+
+    .album-meta h3 { 
+        margin: 15px 0 5px 0; 
+        color: #c080ff; 
+    }
+
+    .album-meta p { 
+        color: #888;
+        margin: 0; 
+    }
+
+    .track-grid {
+        display: grid;
+        grid-template-rows: repeat(10, auto);
+        grid-auto-flow: column; 
+        gap: 10px 30px;
+        flex: 1;
+    }
+
+    .item {
+        padding: 8px 12px;
+        border-radius: 6px;
+        font-size: 14px;
+        color: #ccc;
+        cursor: pointer;
+        transition: 0.2s;
+        white-space: nowrap;
+    }
+
+    .item span {
+        color: #555;
+        margin-right: 10px;
+        font-weight: bold;
+    }
+
+    .item:hover {
+        background: rgba(192, 128, 255, 0.1);
+        color: #c080ff;
+    }
+
+    .item:hover span {
+        color: #c080ff;
     }
